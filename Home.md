@@ -3,19 +3,19 @@
 ### Aws and Azure cloud
 
 
-*Backup and Archival*
+**Backup and Archival**
 
 - Backup is taken for recovering from failures quickly whereas archiving is done to recover from disasters & it will take more time.
 - Cloud is all about using some one else’s hardware
 - AWS and Azure offer Backup and Archival solutions
 
-*What are different storage needs for organization*
+**What are different storage needs for organization**
 
 - Disk Storage: A disk typically is attached to a server
 - Network Storage: A disk that is typically mounted on multiple systems with in a network
 - Blob Storage: This storage refers to accessing the data over internet with urls
 
-*Disks*
+**Disks**
 - A disk typically needs a filesystem to be identified by OS. Windows supports NTFS and linux has many filesystems (ext4, xfs,..)
 - In window a disk can be partitioned and drives (C, D..) can be created
 - In linux, a disk can be partitioned and mounted
@@ -26,7 +26,7 @@
 # March 19
 
 ### Disk Performance
-- *Hardware Types*: Disks have the following hardware types
+- **Hardware Types**: Disks have the following hardware types
      - Magnetic Disks
      - HDD (Hard disk Drive)
      - SSD (Solid State Drives)
@@ -40,39 +40,39 @@
 - 1 kibi (kib) = 1024 bytes
 - 1 kb = 1000 bytes
 - When you create storage in cloud we get (GiB, MiB, KiB, TiB) options
-*Storage Migration is of two Types*
+**Storage Migration is of two Types**
 
-*Online:*
+**Online:**
 - Agent Based
 - Dedicated Hardware (Regular Data Transfers)
 
-*Offline: (One-time)*
+**Offline: (One-time)**
 
 ### AWS Snowball
 - [ Azure](https://directdevops.blog/2025/03/19/multicloud-classroom-notes-19-mar-2025/#) Data Box
 
-#### *Virtualization*
-*Explore Virtualization and findout what vmware, kvm and Hyper-V are ?*
+#### **Virtualization**
+**Explore Virtualization and findout what vmware, kvm and Hyper-V are ?**
 
 - Virtualization is a technology that allows multiple virtual machines (VMs) to run on a single physical hardware system by creating an abstraction layer over the hardware. This enables more efficient use of resources and is foundational for cloud computing. Three prominent virtualization technologies are VMware, KVM (Kernel-based Virtual Machine), and Hyper-V.
 
-*VMware*
+**VMware**
 
-- *Overview:* VMware is a leading provider of virtualization and cloud computing software, founded in 1998 and now a subsidiary of Dell Technologies. Its primary product is the VMware hypervisor, which allows multiple VMs to operate on a single physical server, each capable of running its own operating system.
+- **Overview:** VMware is a leading provider of virtualization and cloud computing software, founded in 1998 and now a subsidiary of Dell Technologies. Its primary product is the VMware hypervisor, which allows multiple VMs to operate on a single physical server, each capable of running its own operating system.
 
-*KVM (Kernel-based Virtual Machine)*
+**KVM (Kernel-based Virtual Machine)**
 
-- *Overview:* KVM is an open-source virtualization technology integrated into the Linux kernel. It transforms Linux into a Type 1 hypervisor, allowing it to host multiple isolated VMs.
+- **Overview:** KVM is an open-source virtualization technology integrated into the Linux kernel. It transforms Linux into a Type 1 hypervisor, allowing it to host multiple isolated VMs.
 
-*Hyper-V*
+**Hyper-V**
 
-- *Overview:* Hyper-V is Microsoft’s hardware virtualization product that allows users to create and manage VMs. It is included in Windows Server and some client versions of Windows.
+- **Overview:** Hyper-V is Microsoft’s hardware virtualization product that allows users to create and manage VMs. It is included in Windows Server and some client versions of Windows.
 
 
 # March 20
 
 ## AWS Storage Services
-- *Storage Services offered by AWS*
+- **Storage Services offered by AWS**
 
 ![image](https://github.com/user-attachments/assets/6e8c1674-29c6-4c39-b198-a387bad2198f)
 
@@ -138,18 +138,18 @@
     - you can treat it is as unlimited storage.
     - individual file size restrictions are applicable (5TB)
 
-*Why do we need this?*
+**Why do we need this?**
 
 - Google Drive, One Drive, iCloud all of them are internally blob storages.
 - All streaming/ott platforms uses blob storages
 - Data lakes on Blob storage
 
-*How cloud’s charge for Blob [ Storage](https://directdevops.blog/2025/03/22/multicloud-classroom-notes-22-mar-2025/#) ? Google Cloud Platform training*
+**How cloud’s charge for Blob [ Storage](https://directdevops.blog/2025/03/22/multicloud-classroom-notes-22-mar-2025/#) ? Google Cloud Platform training**
 
 - Size
 - Data transfer costs
 
-*To fine tune costs we have pricing models*
+**To fine tune costs we have pricing models**
 
 - Frequently accessed data:
      - Storage cost will be high
@@ -171,8 +171,8 @@
 
 #### Infrastructure
 
-- *Region:* This is geographical area which has Availability Zones (AZ)
-- *AZ:* This a location/site with in region where AWS hosts datacenters
+- **Region:** This is geographical area which has Availability Zones (AZ)
+- **AZ:** This a location/site with in region where AWS hosts datacenters
 
 #### S3
 
@@ -185,9 +185,9 @@
 
 #### Terms
 
-- *Bucket:* Bucket can have objects or folders or both
-- *Object:* This represents file
-- *Permission*
+- **Bucket:** Bucket can have objects or folders or both
+- **Object:** This represents file
+- **Permission**
 
 #### Creating first s3 bucket
 
@@ -202,7 +202,7 @@
 ![image](https://github.com/user-attachments/assets/f55932f9-7055-4300-8632-b2e63912d88f)
 
 
-#### *Uploading content to buckets*
+#### **Uploading content to buckets**
 - Navigate into s3 bucket
 
 ![image](https://github.com/user-attachments/assets/23b7bd3c-5982-4b53-9b13-0b1d026d5e29)
@@ -212,11 +212,11 @@ Upload any file (png or mp3 or mp4 or pdf)
 ![image](https://github.com/user-attachments/assets/24eed6f2-1742-458a-a7ba-d716934dc5ea)
 ![image](https://github.com/user-attachments/assets/63b6d39e-3f8d-4be0-b185-57e03b78edfb)
 
-#### *Delete the buckets*
+#### **Delete the buckets**
 - S3 buckets have to be empty before delete
-- *Note:* Watch classroom video for steps
+- **Note:** Watch classroom video for steps
 
-#### *Exercise*
+#### **Exercise**
 - Create an s3 bucket in any region
 - upload 3 files
 - Ensure you can access over http(s)
@@ -235,8 +235,8 @@ Upload any file (png or mp3 or mp4 or pdf)
     - Availability: How much data is available for access.
 
 - Frequently accessed Data
-- *Standard:*
-      - This is default [ storage](https://directdevops.blog/2025/03/23/multicloud-classroom-notes-23-mar-2025/#) class. As part of free tier accounts we 
+- **Standard:**
+      - This is default [ storage](https://directdevops.blog/2025/03/23/multicloud-classroom-notes-23-mar-2025/#) class. As part of free tier accounts we
         can use 5GB of Standard Storage for free.
       - Availability: 99.99%
       - Durability: 99.99999999999 (eleven 9s)
@@ -314,7 +314,7 @@ Upload any file (png or mp3 or mp4 or pdf)
 ## Requester Pays
 
 - S3 charges for storage and access,
-- I can have s3 bucket and enable requester pays i.e. storage cost will be paid by me and request cost will be paid by requester (who is generally other 
+- I can have s3 bucket and enable requester pays i.e. storage cost will be paid by me and request cost will be paid by requester (who is generally other
   aws account)
 
 ## S3 Static Website Hosting
@@ -382,10 +382,10 @@ Upload any file (png or mp3 or mp4 or pdf)
 - Creating [storage account](https://learn.microsoft.com/en-us/azure/storage/common/storage-account-create?tabs=azure-portal)
 - Pattern for storage account blob url
 
-
-https://<storage-acc-name>.blob.core.windows.net/<container>/<blob-path>
+```
+https://<storage-acc-name>.[blob.core.windows.net/](http://blob.core.windows.net/)<container>/<blob-path>
 https://qtstorageaccount27march.blob.core.windows.net/documents/1.txt
-
+```
 
 - [Enable versions in Azure Storage Account](https://learn.microsoft.com/en-us/azure/storage/blobs/versioning-enable?tabs=portal)
 - [Host a static website](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-static-website)
@@ -450,7 +450,7 @@ https://qtstorageaccount27march.blob.core.windows.net/documents/1.txt
 
 ### MVP FOR Cloud And DevOps Engineers
 
-
+```
 Cloud + DevOps
 Engineer (0-2)
 CI/CD (Git, GitHubActions/AzureDevOps/Jenkins)
@@ -464,10 +464,10 @@ Cloud:
 Compute (VM)
 Networking
 Storage
-
+```
 
 ### Engineer (2-5)
-
+```
  CI/CD (Git, GitHubActions/AzureDevOps/Jenkins)
  Terraform
  Containers
@@ -480,10 +480,10 @@ Storage
    Networking  (LB, VPN Networking)
    Storage (Access)
  Observability
-
+```
 
 ### Sr Engineer (5+)
-
+```
  Design (Case studies)
  CI/CD (Git, GitHubActions/AzureDevOps/Jenkins)
  Terraform
@@ -497,7 +497,7 @@ Storage
    Networking  (LB, VPN Networking)
    Storage (Access)
  Observability
-
+```
 
 # April 4
 
@@ -603,4 +603,162 @@ Here is a comparison of the various AWS EBS volume types with respect to IOPS, T
 - Share the snapshot with other accounts.
 - Automating Snapshot creation:
     - Use Snapshot policies
-    - Azure Backup/AWS Backup
+    - Azure Backup/AWS Backup
+
+# April 7
+
+## Network file shares
+- Overview
+
+![image](https://github.com/user-attachments/assets/80fa63e4-9a35-49ba-afdf-477957cd1803)
+
+- Mounting happens over the network
+
+![image](https://github.com/user-attachments/assets/d3c22033-0000-4c4e-93e7-af741b3d9aaf)
+
+### Options for Network Storage
+- Here is a comparison of different network storage options in tabular format, covering their types, features, and use cases:
+
+| Type                     | Description                                                              | Key Features                                                                 | Ideal Use Cases                                   |
+|--------------------------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------|---------------------------------------------------|
+| Direct Attached Storage (DAS) | Storage directly attached to a server or workstation.                   | – Simple setup  <br> – Low cost  <br> – Limited scalability  <br> – No network sharing | Small networks, single-server environments         |
+| Network Attached Storage (NAS) | Dedicated storage device connected to a network, providing file-based data access. | – Centralized storage  <br> – Easy file sharing  <br> – Supports NFS/SMB protocols  <br> – RAID for redundancy | Small to medium businesses, file sharing           |
+| Storage Area Network (SAN)     | High-speed network that provides block-level storage access to multiple servers. | – High performance  <br> – Scalable  <br> – Uses Fibre Channel or iSCSI  <br> – Suitable for mission-critical apps | Large enterprises, data centers, high-speed needs |
+| Cloud Storage                  | Storage solutions offered by cloud providers like AWS, Azure, and Google Cloud. | – Pay-as-you-go model  <br> – Scalable on demand  <br> – Accessible globally  <br> – Managed services available | Backup, disaster recovery, remote collaboration   |
+
+
+- Examples of Products for Each Type
+
+| Type                     | Description                                                              | Key Features                                                                 | Ideal Use Cases                                   | Examples                                                                 |
+|--------------------------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------|---------------------------------------------------|--------------------------------------------------------------------------|
+| Direct Attached Storage (DAS) | Storage directly attached to a server or workstation.                   | – Simple setup  <br> – Low cost  <br> – Limited scalability  <br> – No network sharing | Small networks, single-server environments         | JBOD (Just a Bunch of Disks), RAID arrays                                |
+| Network Attached Storage (NAS) | Dedicated storage device connected to a network, providing file-based data access. | – Centralized storage  <br> – Easy file sharing  <br> – Supports NFS/SMB protocols  <br> – RAID for redundancy | Small to medium businesses, file sharing           | Synology DiskStation DS1522+, QNAP TS-233-US, TerraMaster F4-423        |
+| Storage Area Network (SAN)     | High-speed network that provides block-level storage access to multiple servers. | – High performance  <br> – Scalable  <br> – Uses Fibre Channel or iSCSI  <br> – Suitable for mission-critical apps | Large enterprises, data centers, high-speed needs | Dell EMC PowerMax, HPE Primera, IBM FlashSystem                         |
+| Cloud Storage                  | Storage solutions offered by cloud providers like AWS, Azure, and Google Cloud. | – Pay-as-you-go model  <br> – Scalable on demand  <br> – Accessible globally  <br> – Managed services available | Backup, disaster recovery, remote collaboration   | Amazon S3, Google Filestore, Microsoft Azure Blob Storage                |
+
+
+## AWS Network File share Offerings
+- EFS (Elastic File Share)
+- FSx (File Share x)
+- EFS Overview
+
+![image](https://github.com/user-attachments/assets/8d41ebc6-f127-4bf3-a0b7-b4c3d9e15f7a)
+
+
+#### EFS in existing network (VPC)
+- Create two ubuntu systems in two different zones
+
+![image](https://github.com/user-attachments/assets/641cc0cd-c04c-48b8-88e1-7e432d9f3fe1)
+
+- Now create an EFS as discussed in the class
+- [Refer Here](https://docs.aws.amazon.com/efs/latest/ug/mounting-fs.html) for instructions on how to mount
+- On ubuntu install nfs client
+```
+sudo apt update
+sudo apt-get -y install nfs-common
+```
+- Create a folder called as /projects
+- Now mount using instructions
+
+![image](https://github.com/user-attachments/assets/af682a96-9b4b-431f-9335-b71aa1a12b54)
+
+- We have mounted to /projects
+```sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2,noresvport fs-07760194a1be46edf.efs.ap-south-1.amazonaws.com:/ /projects```
+
+- Now execute df -h
+![image](https://github.com/user-attachments/assets/c3ba79d6-6dee-4327-bb6a-50db164c966c)
+
+#### EFS in new network (VPC)
+- Note: Watch classroom video for steps
+-  - I will create a network and security group
+Exercise: Repeat the exact same with Redhat Instances
+
+# April 8
+
+## Azure File Storage
+- [Refer Here](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction) for Azure file share
+- [Creating file shares](https://learn.microsoft.com/en-us/azure/storage/files/storage-how-to-use-files-portal?tabs=azure-portal)
+    - [NFS File share](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-quick-create-use-linux)
+    - [SMB File share](https://learn.microsoft.com/en-us/azure/storage/files/storage-how-to-create-file-share?tabs=azure-portal)
+- [Azure File Share Tiers](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-planning#available-protocols)
+- Watch the clasroom video for mounting fileshares on linux machines
+
+#### AWS Third Party Storage Solutions
+- AWS Offers a service called as fsX which is a file share supporting third party vendors
+
+#### Findout Pricing for
+- Using EFS with 100 TB with different options
+- Using FSx with 100 TB with different options
+- USing Azure File share with 100 TB
+- Usign Azure Netapp File with 100 TB
+- Note: Shared Disk and Multi-Attach EBS are used primarily for systems to quickly recover from failures i.e. Failover kind of Scenarios.
+
+# April 9
+
+## Databases
+- Database as a service is offered by Cloud Providers
+- Watch classroom video to understand what database as a service is.
+
+
+# April 10
+
+## Database as a Service
+
+### Relational Databases
+
+- In this category of Databases, Data is stored in a database, which is categorized into tables.
+- Each Table will have columns which represent fields and rows which represent records
+- Tables will have relationships between them
+- We need DBMS to manage database, [ Softwares](https://directdevops.blog/2025/04/10/multicloud-classroom-notes-10-apr-2025/#) which offer them are
+    - Microsoft SQL Server
+    - Oracle
+    - mysql
+    - Postgres
+    - DB2
+- AWS has a service called as [ RDS](https://directdevops.blog/2025/04/10/multicloud-classroom-notes-10-apr-2025/#) where the following database engines are offered as service
+    - SQL Server
+    - Oracle
+    - mysql/mariadb
+    - Postgres
+    - SQL Server
+    - Aurora:
+        - Postgres
+        - mysql
+- Azure offers Database as a service for
+    - SQL Server
+    - mysql/maria
+    - postgres
+
+#### AWS RDS
+- Overview
+
+![image](https://github.com/user-attachments/assets/9c090ec8-f9ff-4a0a-88de-1fe77d0566a3)
+
+
+- RDS is created in the network (VPC) and requires at least two subnets provided to RDS (DB Subnet Group) while creation.
+- RDS instances can be public or private
+- RDS instances will have pricing similar to ec2 i.e. hourly billing and storage charges
+- RDS instances support disks with autoscaling (Start from 20 GB and AWS will automatically increase disk size when needed)
+- AWS Generally gives 3 ways of creating a database instance
+    - Single AZ
+    - Multi AZ
+    - Multi Az Cluster
+
+### Lets create a Single AZ mysql instance
+- Single AZ mysql
+- network: default
+- subnet group: default
+- access: public
+- free tier:
+- Watch classroom video for screen shots
+
+![image](https://github.com/user-attachments/assets/de926db6-f0a5-4fcd-b2d5-bfe5e5d1c717)
+
+![image](https://github.com/user-attachments/assets/ce8467a7-fb21-4fdc-840f-7331623c56d8)
+
+- Terms to understand
+    - Replications
+    - Failover
+- Exercise: Try creating
+    - Single Database with mysql in Azure
+    - Single Database with Postgres in AWS
