@@ -762,3 +762,59 @@ Exercise: Repeat the exact same with Redhat Instances
 - Exercise: Try creating
     - Single Database with mysql in Azure
     - Single Database with Postgres in AWS
+
+# 12/Apr/2025
+
+## AWS RDS
+### Read – Replica
+- Overview
+![image](https://github.com/user-attachments/assets/d88e300f-50fe-4dd1-9cd1-37eab776e0d0)
+
+- We will an RDS instance which is primary instance, we can add a read replica which helps in
+   - distributing the load
+   - Reducing downtime
+
+- Multi-AZ
+- Overview
+![image](https://github.com/user-attachments/assets/924dd56f-b71d-4cc7-9711-8d5b221db881)
+
+- We will have master and standby instance and failover is automatic
+![image](https://github.com/user-attachments/assets/3b7e8a18-468e-4246-a264-3be6a1210171)
+#### Multi-AZ Cluster
+- Overview
+![image](https://github.com/user-attachments/assets/0a5319a9-42ec-4bf6-89a0-bc421187a0ed)
+
+### Aurora
+- Amazon offers aurora databases for mysql and postgres
+- Amazon’s claim Aurora delivers up to 5x the performance of MySQL and 3x that of PostgreSQL without requiring changes to most applications
+![image](https://github.com/user-attachments/assets/3b718ed2-3ab4-4794-835c-a01793b5b474)
+
+### Azure Microsoft SQL Server
+[ Azure](https://directdevops.blog/2025/04/12/multicloud-classroom-notes-12-apr-2025/#) offers Microsoft Server in 3 services
+- Azure SQL
+- Azure SQL VM
+- Azure SQL Managed Instances
+
+#### Create an azure sql database
+[Refer Here](https://learn.microsoft.com/en-us/azure/azure-sql/database/single-database-create-quickstart?view=azuresql&tabs=azure-portal)
+
+![image](https://github.com/user-attachments/assets/bcdebc4e-9c53-4cd6-ac3c-a366d24acd8e)
+
+#### Purchasing models
+- DTU:
+    - Basic
+    - Standard
+    - Premium
+
+- vCore:
+   - General purpose
+   - Hyperscale
+   - Business Critical
+
+
+
+
+
+
+
+
